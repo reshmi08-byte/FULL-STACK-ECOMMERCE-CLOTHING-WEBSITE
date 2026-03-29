@@ -1,0 +1,193 @@
+.payment-page {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.payment-container {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+.payment-header {
+    background-color: var(--color-surface-hover);
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.payment-header h1 {
+    font-size: 1.5rem;
+    color: var(--color-text);
+    margin: 0 0 0.5rem 0;
+}
+
+.payment-header p {
+    color: var(--color-text-light);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.payment-content {
+    padding: 2rem;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.payment-method-option {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: var(--color-background);
+}
+
+.payment-method-option.selected {
+    border-color: var(--color-primary);
+    background-color: rgba(99, 102, 241, 0.05);
+}
+
+.payment-method-option input {
+    margin-right: 1rem;
+    accent-color: var(--color-primary);
+}
+
+.payment-method-option .method-name {
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--color-text);
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.gpay-section, .cod-section {
+    padding: 1.5rem;
+    background-color: var(--color-background);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-md);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.gpay-section p, .cod-section p {
+    color: var(--color-text-light);
+    margin-bottom: 1rem;
+}
+
+.mock-gpay-btn {
+    background-color: #000;
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 24px;
+    display: inline-block;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.mock-gpay-btn:hover {
+    transform: scale(1.02);
+}
+
+.payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.payment-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.payment-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.payment-form label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.payment-form input {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.payment-form input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.payment-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--color-background);
+    border-radius: var(--radius-md);
+    margin-top: 0.5rem;
+    border: 1px solid var(--color-border);
+}
+
+.payment-total span {
+    color: var(--color-text-light);
+    font-weight: 500;
+}
+
+.payment-total strong {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+}
+
+.btn-pay {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+.btn-back {
+    width: 100%;
+    margin-top: -0.5rem;
+    background-color: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+}
+
+.btn-back:hover {
+    background-color: var(--color-surface-hover);
+}
+
+@media (max-width: 480px) {
+    .payment-form .form-row {
+        grid-template-columns: 1fr;
+    }
+}
